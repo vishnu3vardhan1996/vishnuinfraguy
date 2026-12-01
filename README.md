@@ -1,4 +1,4 @@
-# Vishnu — Cloud & DevSecOps Portfolio
+# Vishnuvardhan Chellamuthu — Cloud & DevSecOps Portfolio
 
 A responsive React + Vite portfolio based on the supplied resume.
 
