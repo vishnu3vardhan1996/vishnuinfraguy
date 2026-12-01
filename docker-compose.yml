@@ -5,3 +5,12 @@ services:
     restart: unless-stopped
     ports:
       - "8080:80"
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: vishnu-cloudflared
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run --token ${CLOUDFLARE_TUNNEL_TOKEN}
+    environment:
+      - CLOUDFLARE_TUNNEL_TOKEN=${CLOUDFLARE_TUNNEL_TOKEN}
+    depends_on:
+      - portfolio
