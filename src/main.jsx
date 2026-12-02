@@ -67,7 +67,7 @@ function App() {
   return (
     <>
       <header className="topbar">
-        <a className="brand" href="#home" onClick={closeMenu}><span className="brand-mark">V</span><span>Vishnu<span className="brand-dot">.</span></span></a>
+        <a className="brand" href="#home" onClick={closeMenu}><span className="brand-mark">V</span><span>Vishnuvardhan Chellamuthu</span></a>
         <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation"><Menu size={21}/></button>
         <nav className={menuOpen ? "nav nav-open" : "nav"}>
           {["About", "Expertise", "Experience", "Certifications", "Contact"].map(x =>
@@ -168,7 +168,7 @@ function App() {
           </div>
         </div></section>
       </main>
-      <footer className="footer"><div className="wrap"><a className="brand" href="#home"><span className="brand-mark">V</span><span>Vishnu<span className="brand-dot">.</span></span></a><span>Designed & built with care · © {new Date().getFullYear()} Vishnuvardhan Chellamuthu</span><a href="#home" className="back-top">Back to top ↑</a></div></footer>
+      <footer className="footer"><div className="wrap"><a className="brand" href="#home"><span className="brand-mark">V</span><span>Vishnuvardhan Chellamuthu</span></a><span>Designed & built with care · © {new Date().getFullYear()} Vishnuvardhan Chellamuthu</span><a href="#home" className="back-top">Back to top ↑</a></div></footer>
     </>
   );
 }
