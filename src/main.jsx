@@ -87,7 +87,7 @@ function App() {
               <a className="button button-primary" href="#experience">Explore my work <ArrowUpRight size={17}/></a>
               <a className="button button-quiet" href="mailto:vishnu3vardhan1996@gmail.com">Get in touch <Mail size={16}/></a>
             </div>
-            <div className="hero-meta"><span><MapPin size={14}/> Bangalore, India</span><span className="meta-divider"/> <span>7+ years in cloud & DevOps</span></div>
+            <div className="hero-meta"><span><MapPin size={14}/> Bangalore, India</span><span className="meta-divider"/> <span>8+ years in cloud & DevOps</span></div>
           </div>
           <div className="hero-visual" aria-label="Cloud engineering illustration">
             <div className="visual-grid"/>
@@ -100,7 +100,7 @@ function App() {
         </section>
 
         <section className="proof-strip"><div className="wrap proof-grid">
-          <div><strong>7+</strong><span>Years of experience</span></div>
+          <div><strong>8+</strong><span>Years of experience</span></div>
           <div><strong>125M</strong><span>Users supported at scale</span></div>
           <div><strong>70%</strong><span>Less manual provisioning</span></div>
           <div><strong>35%</strong><span>Lower MTTD</span></div>
@@ -112,7 +112,7 @@ function App() {
             <div><h2>Engineering for<br/><span>real-world scale.</span></h2></div>
             <div className="about-text">
               <p className="large-copy">I design, build and operate cloud platforms that help teams ship dependable software securely.</p>
-              <p>Across more than seven years in cloud and DevOps engineering, I've worked on large-scale migrations, Kubernetes platforms, infrastructure as code, CI/CD automation and observability. I enjoy connecting architecture decisions with hands-on implementation — from network foundations and security controls to production delivery.</p>
+              <p>Across more than eight years in cloud and DevOps engineering, I've worked on large-scale migrations, Kubernetes platforms, infrastructure as code, CI/CD automation and observability. I enjoy connecting architecture decisions with hands-on implementation — from network foundations and security controls to production delivery.</p>
               <div className="inline-facts"><span><MapPin size={15}/> Bangalore, Karnataka</span><span><Terminal size={15}/> Hands-on engineering</span></div>
             </div>
           </div>
