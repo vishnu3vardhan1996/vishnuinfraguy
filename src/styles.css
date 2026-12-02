@@ -83,7 +83,7 @@ a {
   align-items: center;
   gap: 30px;
   color: #aebacc;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700
 }
 
@@ -122,7 +122,7 @@ a {
 .eyebrow,
 .section-label,
 .micro-label {
-  font: 11px "DM Mono", monospace;
+  font: 16px "DM Mono", monospace;
   letter-spacing: 1.5px;
   color: #91b7e5
 }
@@ -204,7 +204,7 @@ a {
   gap: 15px;
   margin-top: 35px;
   color: #8393a8;
-  font-size: 11px
+  font-size: 15px
 }
 
 .hero-meta span {
@@ -370,7 +370,7 @@ a {
 .proof-grid span {
   display: block;
   color: #8798ae;
-  font-size: 10px;
+  font-size: 14px;
   margin-top: 5px
 }
 
@@ -403,14 +403,14 @@ a {
 }
 
 .large-copy {
-  font-size: 19px;
+  font-size: 21px;
   line-height: 1.6;
   color: #dbe5f2;
   margin: 0 0 16px
 }
 
 .about-text>p:not(.large-copy) {
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.9;
   color: #94a5ba
 }
@@ -420,7 +420,7 @@ a {
   gap: 22px;
   margin-top: 26px;
   color: #9cb1cb;
-  font: 10px "DM Mono"
+  font: 13px "DM Mono"
 }
 
 .inline-facts span {
@@ -443,9 +443,9 @@ a {
 }
 
 .section-heading p {
-  font-size: 12px;
+  font-size: 14px;
   color: #91a1b6;
-  max-width: 350px;
+  max-width: 370px;
   line-height: 1.7;
   margin: 0 0 5px
 }
@@ -475,7 +475,7 @@ a {
 }
 
 .skill-card h3 {
-  font-size: 13px;
+  font-size: 14px;
   margin: 17px 0 14px
 }
 
@@ -486,7 +486,7 @@ a {
 }
 
 .chips span {
-  font-size: 9px;
+  font-size: 15px;
   color: #a9b8ca;
   border: 1px solid #35465d;
   padding: 6px 8px;
@@ -530,18 +530,18 @@ a {
 }
 
 .job-top h3 {
-  font-size: 17px;
+  font-size: 18px;
   margin: 0 0 5px
 }
 
 .job-top p {
-  font-size: 12px;
+  font-size: 14px;
   color: #9cb0c8;
   margin: 0
 }
 
 .period {
-  font: 10px "DM Mono";
+  font: 13px "DM Mono";
   color: #91a7c2;
   white-space: nowrap;
   padding-top: 4px
@@ -551,7 +551,7 @@ a {
   padding-left: 17px;
   margin: 18px 0 0;
   color: #9eacc0;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.85
 }
 
@@ -605,7 +605,7 @@ a {
 .impact-grid span {
   display: block;
   color: #9eafc4;
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.65;
   margin-top: 10px;
   max-width: 210px
@@ -634,7 +634,7 @@ a {
 
 .education p,
 .education small {
-  font-size: 11px;
+  font-size: 13px;
   color: #99a9bd
 }
 
@@ -648,7 +648,7 @@ a {
   gap: 13px;
   padding: 16px 0;
   border-bottom: 1px solid #26364b;
-  font-size: 12px
+  font-size: 14px
 }
 
 .cert-check {
@@ -701,7 +701,7 @@ a {
   align-items: center;
   gap: 8px;
   color: #aebed1;
-  font-size: 11px
+  font-size: 14px
 }
 
 .footer {
@@ -890,7 +890,7 @@ a {
   }
 
   .chips span {
-    font-size: 8px
+    font-size: 12px
   }
 
   .job {
